@@ -1,0 +1,27 @@
+npm warn Unknown env config "python". This will stop working in the next major version of npm.
+
+> angular-project@0.0.0 start
+> ng serve
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names              |  Raw size
+main.js             | main               |  40.45 kB | 
+styles.css          | styles             |   2.09 kB | 
+chunk-YQOESBWP.js   | -                  | 754 bytes | 
+
+                    | Initial total      |  43.30 kB
+
+Lazy chunk files    | Names              |  Raw size
+chunk-HND3FRUD.js   | contact-component  |  44.94 kB | 
+chunk-LC7WZIQR.js   | about-component    |  40.38 kB | 
+chunk-F52O4J4K.js   | home-component     |  37.12 kB | 
+chunk-BW6UKKUW.js   | -                  |  20.05 kB | 
+chunk-6DIOI47A.js   | services-component |   9.61 kB | 
+
+Application bundle generation complete. [2.996 seconds] - 2025-11-26T10:06:24.409Z
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  press h + enter to show help

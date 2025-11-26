@@ -1,0 +1,40 @@
+<header class="header">
+  <div class="container">
+    <div class="header__content">
+      <a routerLink="/" class="header__logo" (click)="closeMenu()">
+        <span class="logo-text">Modern</span><span class="logo-accent">Site</span>
+      </a>
+
+      <nav class="header__nav" [class.active]="isMenuOpen()">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()">
+              Главная
+            </a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">
+              О нас
+            </a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/services" routerLinkActive="active" (click)="closeMenu()">
+              Услуги
+            </a>
+          </li>
+          <li class="nav-item">
+            <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+              Контакты
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="header__burger" (click)="toggleMenu()" [class.active]="isMenuOpen()" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>

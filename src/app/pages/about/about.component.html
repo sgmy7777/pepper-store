@@ -1,0 +1,139 @@
+<div class="about-page">
+  <!-- Hero Section -->
+  <section class="about-hero">
+    <div class="container">
+      <h1 class="about-hero__title">О нас</h1>
+      <p class="about-hero__subtitle">
+        Мы команда профессионалов, создающих инновационные цифровые решения
+      </p>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section class="about-story">
+    <div class="container">
+      <div class="about-story__content">
+        <div class="about-story__text">
+          <h2>Наша история</h2>
+          <p>
+            ModernSite была основана в 2013 году группой энтузиастов, которые верили в силу технологий 
+            для трансформации бизнеса. За годы работы мы выросли от небольшой команды до крупной компании, 
+            реализовавшей более 500 проектов для клиентов по всему миру.
+          </p>
+          <p>
+            Наша миссия - помогать компаниям достигать своих целей через инновационные цифровые решения. 
+            Мы используем передовые технологии и лучшие практики индустрии, чтобы создавать продукты, 
+            которые действительно работают.
+          </p>
+        </div>
+        <div class="about-story__image">
+          <div class="image-placeholder">
+            <svg width="200" height="200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="about-stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" *ngFor="let stat of stats">
+          <div class="stat-card__value">{{ stat.value }}</div>
+          <div class="stat-card__label">{{ stat.label }}</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values Section -->
+  <section class="about-values">
+    <div class="container">
+      <h2 class="section-title">Наши ценности</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h3>Качество</h3>
+          <p>Мы стремимся к совершенству в каждом проекте и никогда не идем на компромиссы в качестве.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <h3>Инновации</h3>
+          <p>Постоянно изучаем новые технологии и подходы, чтобы предлагать лучшие решения.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3>Команда</h3>
+          <p>Наша сила в людях - профессионалах, которые любят свое дело и работают как единое целое.</p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+          </div>
+          <h3>Клиентоориентированность</h3>
+          <p>Успех наших клиентов - наш главный приоритет и мерило эффективности работы.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="about-team">
+    <div class="container">
+      <h2 class="section-title">Наша команда</h2>
+      <p class="section-description">
+        Познакомьтесь с профессионалами, которые делают магию возможной
+      </p>
+      <div class="team-grid">
+        <div class="team-card" *ngFor="let member of team">
+          <div class="team-card__image">
+            <img [src]="member.image" [alt]="member.name">
+          </div>
+          <h3 class="team-card__name">{{ member.name }}</h3>
+          <p class="team-card__position">{{ member.position }}</p>
+          <div class="team-card__social">
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
