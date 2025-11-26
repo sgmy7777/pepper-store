@@ -1,0 +1,43 @@
+<section class="features">
+  <div class="container">
+    <div class="features__header">
+      <h2 class="section-title">Почему выбирают нас</h2>
+      <p class="section-description">
+        Мы предлагаем комплексные решения, которые помогут вашему бизнесу достичь новых высот
+      </p>
+    </div>
+
+    <div class="features__grid">
+      <div class="feature-card" *ngFor="let feature of features">
+        <div class="feature-card__icon feature-card__icon--{{feature.icon}}">
+          <ng-container [ngSwitch]="feature.icon">
+            <svg *ngSwitchCase="'code'" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            <svg *ngSwitchCase="'responsive'" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+            </svg>
+            <svg *ngSwitchCase="'performance'" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+            </svg>
+            <svg *ngSwitchCase="'security'" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <svg *ngSwitchCase="'support'" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <svg *ngSwitchCase="'scalable'" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+              <polyline points="17 6 23 6 23 12"></polyline>
+            </svg>
+          </ng-container>
+        </div>
+        <h3 class="feature-card__title">{{ feature.title }}</h3>
+        <p class="feature-card__description">{{ feature.description }}</p>
+      </div>
+    </div>
+  </div>
+</section>
